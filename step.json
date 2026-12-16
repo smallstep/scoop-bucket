@@ -1,19 +1,19 @@
 {
-    "version": "0.31.0",
+    "version": "0.31.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/smallstep/cli/releases/download/v0.31.0/step_windows_0.31.0_amd64.zip",
+            "url": "https://github.com/smallstep/cli/releases/download/v0.31.1/step_windows_0.31.1_amd64.zip",
             "bin": [
-                "step_0.31.0/bin/step.exe"
+                "step_0.31.1/bin/step.exe"
             ],
-            "hash": "3b8dc1245fb1dffe3b57bf10cac9b3da9808ed42f7274f869085e1086214d0f4"
+            "hash": "14fb724b041adea20ceac5d356366a0b93d56eb8d156d7e800f6609601ad901d"
         },
         "arm64": {
-            "url": "https://github.com/smallstep/cli/releases/download/v0.31.0/step_windows_0.31.0_arm64.zip",
+            "url": "https://github.com/smallstep/cli/releases/download/v0.31.1/step_windows_0.31.1_arm64.zip",
             "bin": [
-                "step_0.31.0/bin/step.exe"
+                "step_0.31.1/bin/step.exe"
             ],
-            "hash": "f5be7139b78db9d051274c029cc3aefa7d87c16d4867a430eddfebdc8689d922"
+            "hash": "ea10a187fd12cddd6239126a4bb2266d210904d705a5b8fa891f4b128b54ba0a"
         }
     },
     "homepage": "https://smallstep.com/",
