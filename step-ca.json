@@ -1,12 +1,12 @@
 {
-    "version": "0.30.2",
+    "version": "0.31.0",
     "architecture": {
         "64bit": {
-            "url": "http://github.com/smallstep/certificates/releases/download/v0.30.2/step-ca_windows_0.30.2_amd64.zip",
+            "url": "http://github.com/smallstep/certificates/releases/download/v0.31.0/step-ca_windows_0.31.0_amd64.zip",
             "bin": [
                 "step-ca.exe"
             ],
-            "hash": "89912b33a2100e21dab58ed2f8740e6b61556edf5cf135b860f713506f1ccb71"
+            "hash": "7a66a1cd9063a2418521b92b45d61f2eab805b5c984ceb9ced2ed7d3352f1d17"
         }
     },
     "homepage": "https://smallstep.com/docs/step-ca",
